@@ -60,8 +60,8 @@ As before, there were no lines and NPS still remained at around 90 with over 500
 ### **Clinic at the School of the Future on 3/6/2021. Goal: 1500 vaccinations. Actual: 1543**
 
 - We implemented two new approaches to reach out to the community: 
-- 1) We had an ambassador program that engaged people who had been vaccinated at one of our two previous clinics and asked them to share the clinic number with people they know qualify and need a vaccine. We were able to recruit 99 ambassadors to help spread the clinic number to their family members and neighbors.
-- 2) We worked with community group leaders and community establishments to engage their communities, such as local barbershops. 
+- 1\) We had an ambassador program that engaged people who had been vaccinated at one of our two previous clinics and asked them to share the clinic number with people they know qualify and need a vaccine. We were able to recruit 99 ambassadors to help spread the clinic number to their family members and neighbors.
+- 2\) We worked with community group leaders and community establishments to engage their communities, such as local barbershops. 
 - We anticipated 10-15% cancellations/no-shows so we opened up 1750 slots to the community. We booked 1762 appointments and after cancellations and no-shows, we able to go above our target and vaccinate 1543 patients. 
 
 <br/> <hr/>

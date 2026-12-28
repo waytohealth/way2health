@@ -18,13 +18,6 @@ summary: >
   effectiveness of three interventions using social incentives and gamification to
   promote physical activity, weight loss, and improved glycemic control among
   adult type 2 diabetics.
-features:
-  - 
-    feature: Fitbit Device integration
-  - 
-    feature: Social Incentives
-  - 
-    feature: Gamification
 results:
   - result: Gamification interventions had significant increase in activity
   - result: No significant changes in weight or A1c levels

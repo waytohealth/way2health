@@ -4,8 +4,8 @@
         {{ if .Params.image }}
             <img class="rounded shadow-md mb-6" src="{{ .Params.image }}" alt="">
         {{ end }}
-        <span class="text-xl mb-3 font-heading text">{{ .Params.title }}</span>
-        <p class="mt-4 mb-6 text-gray-600 leading-relaxed ">{{ .Params.summary }}</p>
+        <span class="text-xl mb-3 font-heading text">{{ .Title }}</span>
+        <p class="mt-4 mb-6 text-gray-600 leading-relaxed ">{{ .RawSummary }}</p>
         <a class="mt-auto text-blue-700 hover:underline text-right" href="{{ .Permalink }}">Read more</a>
     </div>
 </div>

@@ -1,8 +1,25 @@
-Updated Website for the Way To Health.
+# Way to Health website
 
-Based on [victor-hugo template](https://github.com/netlify-templates/victor-hugo). 
-Deployed via netlify.
-Netlify CMS is also integrated.
+Marketing site for Penn Way to Health.
+
+- [Hugo](https://gohugo.io) builds the pages from `site/content` and `site/layouts`
+- [Tailwind CSS v4](https://tailwindcss.com) styles them; the design tokens are in `site/assets/css/main.css`
+- `site/assets/js/main.js` handles the menus and the project filter, with no libraries
+- [Decap CMS](https://decapcms.org) (formerly Netlify CMS) runs at `/admin`
+- Netlify deploys it, with a preview for every pull request
+
+## Working on it
+
+Needs Node 22 or later. Hugo installs with the other packages.
+
+```
+npm install
+npm run dev            # local server with live reload
+npm run build          # production build into dist/
+npm run build:preview  # the same, including drafts and future posts
+```
+
+Set `ga4` in `site/hugo.toml` to turn on Google Analytics.
 
 ## TO DOs
 - [x] ~~Create base website template in hugo and netlify~~

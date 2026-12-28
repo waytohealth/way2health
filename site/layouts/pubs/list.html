@@ -6,7 +6,7 @@
             <img src="{{ .Params.image }}" alt="">
         </div>
         <div class="lg:w-1/2 px-2">
-            <h2 class="text-5xl mb-6 leading-tight font-heading">{{ .Params.title }}</h2>
+            <h2 class="text-5xl mb-6 leading-tight font-heading">{{ .Title }}</h2>
             <p class="text-gray-500 text-xl leading-relaxed">{{ .Params.subtitle }}</p>
         </div>
     </div>
@@ -17,7 +17,7 @@
     <h2 class="text-3xl text-center leading-tight mb-8 font-heading">Latest Blog Articles</h2>
      <p class="mb-6 text-xl text-center"> <a class="mt-auto text-blue-500 hover:underline" href="blog">Visit our Blog</a></p>
     <div class="flex flex-wrap -mx-4">
-        {{ range first 3 (where .Site.Pages "Type" "blog") }}
+        {{ range first 3 (where .Site.RegularPages "Type" "blog") }}
             {{ partial "blog-summary" . }}
         {{ end }}
     </div>
@@ -28,7 +28,7 @@
     <h2 class="text-3xl text-center leading-tight mb-8 font-heading">Peer Reviewed Publications</h2>
     <p class="mb-6 text-xl text-center text-gray-500"><a class="mt-auto text-blue-500 hover:underline" href="publications">View all our publications in renowned journals</a></p>
     <div class="flex flex-wrap -mx-4">
-        {{ range first 3 (where .Site.Pages "Section" "publications") }}
+        {{ range first 3 (where .Site.RegularPages "Section" "publications") }}
         {{ partial "content-summary" . }}
         {{ end }}
     </div>
@@ -39,7 +39,7 @@
     <h2 class="text-3xl text-center leading-tight mb-8 font-heading">Press mentions about Way to Health powered projects</h2>
     <p class="mb-6 text-xl text-center text-gray-500"><a class="mt-auto text-blue-500 hover:underline" href="press">View all articles, interviews and more</a></p>
     <div class="flex flex-wrap -mx-4">
-        {{ range first 3 (where .Site.Pages "Section" "press") }}
+        {{ range first 3 (where .Site.RegularPages "Section" "press") }}
         {{ partial "content-summary" . }}
         {{ end }}
     </div>

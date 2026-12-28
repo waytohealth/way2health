@@ -10,9 +10,9 @@
             <img class="rounded shadow-md mb-6" src="{{ .Params.image }}" alt="">
         {{ end }}
         {{ if .Params.externallink }}
-        <a class="text-blue-700 hover:underline" href="{{ .Params.externallink }}" target="blank"> <span class="text-xl mb-3 font-heading text">{{ .Params.title }}</span></a>
+        <a class="text-blue-700 hover:underline" href="{{ .Params.externallink }}" target="blank"> <span class="text-xl mb-3 font-heading text">{{ .Title }}</span></a>
         {{ else }}
-        <a class="text-blue-700 hover:underline" href="{{ .Permalink }}"><span class="text-xl mb-3 font-heading text">{{ .Params.title }}</span></a>
+        <a class="text-blue-700 hover:underline" href="{{ .Permalink }}"><span class="text-xl mb-3 font-heading text">{{ .Title }}</span></a>
         {{ end }}
         {{ if .Params.authors }}
         <p class="mt-4 mb-6 text-gray-600 leading-relaxed ">{{ .Params.authors }}</p>
@@ -20,7 +20,7 @@
         {{ if .Params.journal }}
         <p class="mt-4 mb-6 text-gray-600 leading-relaxed text-right">{{ .Params.journal }}</p>
         {{ end }}
-        <p class="mt-4 mb-6 text-gray-600 leading-relaxed ">{{ .Params.summary }}</p>
+        <p class="mt-4 mb-6 text-gray-600 leading-relaxed ">{{ .RawSummary }}</p>
         {{/*  <a class="mt-auto text-blue-700 hover:underline text-right" href="{{ .Params.source }}">Read more</a>  */}}
     </div>
 </div>

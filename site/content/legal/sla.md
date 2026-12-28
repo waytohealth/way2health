@@ -106,26 +106,26 @@ externalurl:
     </thead>
     <tbody>
     	<tr>
-    		<td>**Blocker**.<br/>- *A major issue preventing users or participants from interacting with the platform, such as a system outage.* <br/> - *A major system malfunction resulting in the loss of key functionality.* <br/> - *There are functional limitations that are critical to the daily operation of the study/project.*</td>
-    		<td><br/> - *Production system is down. <br/>- A business critical operation cannot be performed <br/> - The platform sending incorrect feedback to a participant*</td>
+    		<td><strong>Blocker</strong>.<br/>- <em>A major issue preventing users or participants from interacting with the platform, such as a system outage.</em> <br/> - <em>A major system malfunction resulting in the loss of key functionality.</em> <br/> - <em>There are functional limitations that are critical to the daily operation of the study/project.</em></td>
+    		<td><br/> - <em>Production system is down. <br/>- A business critical operation cannot be performed <br/> - The platform sending incorrect feedback to a participant</em></td>
     		<td> < 4 business hours</td>
     		<td>1 business day</td>
     	</tr>
     	<tr>
-    		<td>**Critical** <br/> - *An issue that disrupts normal workflows or could result in an impending failure of the system. There are functional limitations that are critical to the daily operation of the study/project.*</td>
-    		<td><br/> - *Production system functioning with limited capabilities <br/> - System unstable with periodic interruptions*</td>
+    		<td><strong>Critical</strong> <br/> - <em>An issue that disrupts normal workflows or could result in an impending failure of the system. There are functional limitations that are critical to the daily operation of the study/project.</em></td>
+    		<td><br/> - <em>Production system functioning with limited capabilities <br/> - System unstable with periodic interruptions</em></td>
     		<td>1 business day</td>
     		<td>2 business days</td>
     	</tr>
     	<tr>
-    		<td>**Standard** <br/> - *Priority three situations include problems to be resolved as soon as possible.  <br/> - Most of these have acceptable workarounds, or the Product recovers by itself*</td>
-    		<td><br/> - *Errors in production systems but still fully functional <br/> - Malfunction in non-critical functions*</td>
+    		<td><strong>Standard</strong> <br/> - <em>Priority three situations include problems to be resolved as soon as possible.  <br/> - Most of these have acceptable workarounds, or the Product recovers by itself</em></td>
+    		<td><br/> - <em>Errors in production systems but still fully functional <br/> - Malfunction in non-critical functions</em></td>
     		<td>2 business days</td>
-    		<td>5-7 business days <br/> *unless scheduled for a future development iteration*</td>
+    		<td>5-7 business days <br/> <em>unless scheduled for a future development iteration</em></td>
     	</tr>
     	<tr>
-    		<td>**Minor** <br/> - *Minor loss of application functionality or performance. <br/> - There are minor functional limitations that are nonessential to the daily operation of the study/project. <br/> - Minor issues are technical questions or problems requiring resolution - many of which are of “how to” nature* </td>
-    		<td><br/> - *Need clarification of procedures or information in documentation <br/> - Attributes or options do not operate as stated <br/> - Product enhancement requests <br/> - Documentation is incorrect*</td>
+    		<td><strong>Minor</strong> <br/> - <em>Minor loss of application functionality or performance. <br/> - There are minor functional limitations that are nonessential to the daily operation of the study/project. <br/> - Minor issues are technical questions or problems requiring resolution - many of which are of “how to” nature</em> </td>
+    		<td><br/> - <em>Need clarification of procedures or information in documentation <br/> - Attributes or options do not operate as stated <br/> - Product enhancement requests <br/> - Documentation is incorrect</em></td>
     		<td>3 business days</td>
     		<td>N/A</td>
     	</tr>
