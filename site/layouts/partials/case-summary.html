@@ -5,7 +5,7 @@
 <div class="w-full lg:w-1/2 px-4 mb-12 md:mb-0 mt-12 grid-item clinical">
     <div class="relative flex flex-col h-full p-8 shadow-md bg-blue-100">
     {{ end }}
-        <span class="text-xl mb-3 font-heading text text-center font-bold">{{ .Params.title }}</span>
+        <span class="text-xl mb-3 font-heading text text-center font-bold">{{ .Title }}</span>
         <hr />
         <span
             class="absolute top-0 right-0 text-sm py-1 px-3 -mt-4 -mr-2 text-white font-semibold bg-indigo-500 rounded-full">{{ .Params.subdomain }}
@@ -31,7 +31,7 @@
                 {{ end }}
             {{ end }}
         </div> -->
-        <p class="mt-4 mb-6 text-gray-700 leading-relaxed">{{ .Params.summary }}</p>
+        <p class="mt-4 mb-6 text-gray-700 leading-relaxed">{{ .RawSummary }}</p>
         <hr />
         <div class="mt-4">
         {{ if .Params.results }}

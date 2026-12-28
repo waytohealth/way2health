@@ -1,6 +1,6 @@
 node_modules/
 dist/
-site/data/webpack.json
+.hugo_build.lock
+site/resources/
 *.code-workspace
-package-lock.json
-*.DS_Store
+.DS_Store

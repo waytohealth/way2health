@@ -1,6 +1,6 @@
 <div class="container mx-auto px-4">
 <div class="md:flex mt-10 mb-10">
-    <div class="md:flex-shrink-0">
+    <div class="md:shrink-0">
         {{ if .Params.image }}
         <img class="rounded-lg w-full md:w-56" src="{{ .Params.image }}" >
         {{ else }}
@@ -15,14 +15,14 @@
         {{ end }}
 
         {{ if .Params.externallink }}
-            <a href="{{ .Params.externallink }}" target="_blank" class="block mt-1 text-lg leading-tight font-semibold text-indigo-600 hover:underline">{{ .Params.title }}</a>
+            <a href="{{ .Params.externallink }}" target="_blank" class="block mt-1 text-lg leading-tight font-semibold text-indigo-600 hover:underline">{{ .Title }}</a>
         {{ else }}
-            <a href="{{ .Permalink }}" class="block mt-1 text-lg leading-tight font-semibold text-indigo-600 hover:underline">{{ .Params.title }}</a>
+            <a href="{{ .Permalink }}" class="block mt-1 text-lg leading-tight font-semibold text-indigo-600 hover:underline">{{ .Title }}</a>
             <p>{{.ReadingTime}} mins</p>
         {{ end }}
 
         <p class="mt-2 text-gray-500">{{ .Params.authors }}</p>
-        <p class="mt-2 text-gray-600">{{ .Params.summary }}</p>
+        <p class="mt-2 text-gray-600">{{ .RawSummary }}</p>
     </div>
 </div>
 </div>
